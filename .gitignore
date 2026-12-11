@@ -1,0 +1,11 @@
+.bsp/
+.idea/
+.scala-build/
+target/
+.DS_Store
+*.class
+.metals/
+.vscode/
+node_modules
+*.vsix
+copllsp
