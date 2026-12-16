@@ -4,7 +4,7 @@ Lab implementations and coursework exercises for the graduate course **Concepts 
 
 ---
 
-### 📚 Course Concepts & Focus Areas
+### 📚 Course Concepts & Focus Area
 
 * **Syntax & Semantics:** Abstract Syntax Trees (ASTs), operational semantics, and formal language specifications.
 * **Interpreters & Evaluation:** Lexical vs. dynamic scoping, environments, closures, and recursion.
