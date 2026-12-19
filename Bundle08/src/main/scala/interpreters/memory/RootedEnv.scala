@@ -1,5 +1,5 @@
 package interpreters.memory
-
+1
 type Location = Int
 
 /** A rooted env tracks a set of `roots` – locations that are reachable for the purpose of garbage collections.
