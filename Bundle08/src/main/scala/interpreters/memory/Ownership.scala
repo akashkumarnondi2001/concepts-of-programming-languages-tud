@@ -1,5 +1,5 @@
 package interpreters.memory
-1
+
 import interpreters.oo.MemoryView
 
 /** The object language of [[interpreters.oo.ObjectOrientation]], with ownership:
