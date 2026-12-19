@@ -1,5 +1,5 @@
 package interpreters.memory
-1
+
 import interpreters.memory.stores.{Header, Store}
 import interpreters.oo.MemoryView
 
