@@ -1,5 +1,5 @@
 package interpreters.oo
-
+1
 import interpreters.oo.ObjectOrientation.*
 
 /** Renders a snapshot of environment and store, as triggered by [[ObjectOrientation.PrintMemory]]
