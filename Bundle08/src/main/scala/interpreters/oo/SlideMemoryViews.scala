@@ -1,5 +1,5 @@
 package interpreters.oo
-
+1
 import interpreters.oo.ObjectOrientation.*
 import interpreters.oo.ObjectOrientation.Basic
 import interpreters.oo.ObjectOrientation.Basic.{Class, interp}
