@@ -1,7 +1,7 @@
 package interpreters.basic
 
 object ArithmeticExpressions {
-1
+
   // Define the expression language
   // sealed = trait can only be extended in the same scope
   sealed trait Expr
