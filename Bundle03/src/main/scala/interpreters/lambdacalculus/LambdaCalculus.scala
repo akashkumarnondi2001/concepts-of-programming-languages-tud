@@ -1,5 +1,5 @@
 package interpreters.lambdacalculus
-
+1
 object LambdaCalculus {
 
   sealed trait Expression
