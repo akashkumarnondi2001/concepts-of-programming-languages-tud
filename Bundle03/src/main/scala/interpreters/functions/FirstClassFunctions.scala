@@ -1,5 +1,5 @@
 package interpreters.functions
-1
+
 object FirstClassFunctions {
 
   sealed trait FirstClassLAE
