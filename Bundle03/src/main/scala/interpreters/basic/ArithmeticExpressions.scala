@@ -1,5 +1,5 @@
 package interpreters.basic
-1
+
 object ArithmeticExpressions {
 
   // Define the expression language
