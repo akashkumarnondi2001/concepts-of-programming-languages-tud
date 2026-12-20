@@ -1,5 +1,5 @@
 package interpreters.basic
-1
+
 object LetArithmeticExpressions {
 
   sealed trait Expr
