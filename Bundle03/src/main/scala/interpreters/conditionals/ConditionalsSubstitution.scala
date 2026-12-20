@@ -1,5 +1,5 @@
 package interpreters.conditionals
-1
+
 import modularized.Expressions
 import modularized.substitution.StandardSubstitution
 
