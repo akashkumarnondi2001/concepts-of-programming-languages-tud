@@ -1,5 +1,5 @@
 package interpreters.continuations.delimited
-11
+
 class ShiftResetBoundaryTests extends munit.FunSuite {
 
   import ShiftResetBoundary.*
