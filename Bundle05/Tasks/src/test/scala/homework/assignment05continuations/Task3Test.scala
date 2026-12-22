@@ -1,5 +1,5 @@
 package homework.assignment05continuations
-1
+
 import homework.assignment05continuations.Task3.*
 
 import scala.language.implicitConversions
