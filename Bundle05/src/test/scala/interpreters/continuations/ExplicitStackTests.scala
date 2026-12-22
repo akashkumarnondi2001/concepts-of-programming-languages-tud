@@ -1,5 +1,5 @@
 package interpreters.continuations
-
+1
 class ExplicitStackTests extends munit.FunSuite {
 
   import ExplicitStackContinuations.*
