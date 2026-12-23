@@ -1,5 +1,5 @@
 package exercises.ex07objects
-tas
+ta
 import exercises.ex07objects.InterpretersInOO.{*, given}
 import interpreters.oo.ObjectOrientation.*
 import interpreters.oo.ObjectOrientation.Basic.*
