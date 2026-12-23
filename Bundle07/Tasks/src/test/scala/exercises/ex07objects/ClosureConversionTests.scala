@@ -1,5 +1,5 @@
 package exercises.ex07objects
-tasj
+tas
 import interpreters.lambdacalculus.LambdaCalculus.*
 import exercises.ex07objects.ClosureConversion.convert
 import interpreters.oo.ObjectOrientation as OO
