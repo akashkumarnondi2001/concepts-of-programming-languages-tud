@@ -1,5 +1,5 @@
 package homework.assignment08stores
-111
+11
 import homework.assignment08stores.WeakReferences.*
 import interpreters.memory.RootedEnv
 import interpreters.memory.stores.Store
